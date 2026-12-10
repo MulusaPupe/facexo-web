@@ -1,0 +1,16 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.facexo.app",
+      "sha256_cert_fingerprints": [
+        "37:0D:C0:3E:CD:F7:0F:D2:83:04:31:3A:EA:D8:61:9B:21:47:C4:4A:95:14:8E:44:E5:58:63:4F:6A:6D:6B:DC",
+        "6A:72:AA:B4:10:EB:38:D0:9C:81:2C:83:99:B1:92:BE:7A:97:BF:7A:AE:64:2F:89:1C:16:28:9C:5F:97:9D:B6",
+        "AC:7D:E2:C3:B5:7C:E8:7E:77:08:C4:56:13:98:D3:FE:FF:21:D3:36:D2:C8:69:3A:D9:A1:35:65:C2:C3:16:6D",
+        "CC:53:C9:05:20:81:A4:B1:11:3D:AF:13:C3:C7:D7:BE:F4:F6:33:87:21:74:9C:BE:0B:8E:89:75:4D:E1:26:C2",
+        "71:2F:02:D4:8E:C8:57:30:AE:03:49:A7:09:9F:18:EA:A1:BC:AA:27:CE:4B:19:31:15:FF:34:D1:39:25:46:E9"
+      ]
+    }
+  }
+]
